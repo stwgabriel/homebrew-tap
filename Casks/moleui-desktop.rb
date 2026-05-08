@@ -1,4 +1,4 @@
-cask "moleui" do
+cask "moleui-desktop" do
   version "0.4.1"
   sha256 arm:   "d5ef01d4ea9a8c424e518c641b45ad588f1a278c07198968f44c8bcd96d063a8",
          intel: "24274f1c7892e6ead85c55b785071ed878769c6733c1530db7081959f3834a0d"
